@@ -100,7 +100,12 @@ export default function App() {
         college_roll_number: rollNumber
       };
 
-      const res = await fetch("/bfhl", {
+      const backendUrl = import.meta.env.VITE_API_URL || 
+        (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
+          ? "/bfhl"
+          : "https://graph-analyser-api-bajaj.onrender.com/bfhl");
+
+      const res = await fetch(backendUrl, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

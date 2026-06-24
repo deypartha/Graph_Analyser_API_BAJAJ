@@ -1,13 +1,11 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import {
   Network,
   GitBranch,
   AlertTriangle,
   CheckCircle,
   Copy,
-  RotateCcw,
   Sparkles,
-  Info,
   User,
   Mail,
   Hash,

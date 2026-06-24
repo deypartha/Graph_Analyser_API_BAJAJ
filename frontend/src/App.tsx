@@ -20,7 +20,7 @@ import TreeNode from "./components/TreeNode.tsx";
 // Assessment Identity Defaults
 const DEFAULT_USER_ID = "partha_dey_22102004";
 const DEFAULT_EMAIL_ID = "deypartha222004@gmail.com";
-const DEFAULT_ROLL_NUMBER = "2110990000";
+const DEFAULT_ROLL_NUMBER = "2310991251";
 
 const PRESETS = [
   {
@@ -143,7 +143,7 @@ export default function App() {
             </div>
             <div>
               <h1 className="font-extrabold text-slate-900 tracking-tight text-base sm:text-lg flex items-center gap-2">
-                Chitkara Node Hierarchy Analyzer
+                Node Hierarchy Analyzer
               </h1>
               <p className="text-[10px] text-slate-500 font-medium">BFHL Graph Processing Engine • Partha Dey</p>
             </div>

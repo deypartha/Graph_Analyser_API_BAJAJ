@@ -1,0 +1,6 @@
+{
+  "name": "Chitkara Full Stack Challenge",
+  "description": "An interactive full-stack hierarchical tree processing and analysis platform with a robust REST API (/bfhl) and beautiful, interactive visualization tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
